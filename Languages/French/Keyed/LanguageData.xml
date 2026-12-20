@@ -5,12 +5,12 @@
   <StuffList.Stacksize>Taille de pile</StuffList.Stacksize>
   <StuffList.Title>Matériaux</StuffList.Title>
   <StuffList.Metallic>Métalliques</StuffList.Metallic>
-  <StuffList.Woody>Bois</StuffList.Woody>
-  <StuffList.Stony>Pierres</StuffList.Stony>
-  <StuffList.Fabric>Tissus</StuffList.Fabric>
-  <StuffList.Leathery>Cuirs</StuffList.Leathery>
+  <StuffList.Woody>En bois</StuffList.Woody>
+  <StuffList.Stony>En pierre</StuffList.Stony>
+  <StuffList.Fabric>En tissu</StuffList.Fabric>
+  <StuffList.Leathery>En cuir</StuffList.Leathery>
   <StuffList.Base.MarketValue>Valeur marchande</StuffList.Base.MarketValue>
-  <StuffList.Base.Mass>Masse</StuffList.Base.Mass>
+  <StuffList.Base.Mass>Poids</StuffList.Base.Mass>
   <StuffList.Base.ArmorSharp>Armure - Perforation</StuffList.Base.ArmorSharp>
   <StuffList.Base.ArmorBlunt>Armure - Choc</StuffList.Base.ArmorBlunt>
   <StuffList.Base.ArmorHeat>Armure - Ignifugation</StuffList.Base.ArmorHeat>
@@ -18,15 +18,15 @@
   <StuffList.Base.InsulHot>Isolation - Chaleur</StuffList.Base.InsulHot>
   <StuffList.Base.DmgSharp>Dégâts perforants %</StuffList.Base.DmgSharp>
   <StuffList.Base.DmgBlunt>Dégâts contondants %</StuffList.Base.DmgBlunt>
-  <StuffList.Offset.Beauty>Beauté</StuffList.Offset.Beauty>
+  <StuffList.Offset.Beauty>Esthétique</StuffList.Offset.Beauty>
   <StuffList.Factor.MaxHP>PV max. %</StuffList.Factor.MaxHP>
-  <StuffList.Factor.Beauty>Beauté %</StuffList.Factor.Beauty>
+  <StuffList.Factor.Beauty>Esthétique %</StuffList.Factor.Beauty>
   <StuffList.Factor.WorkMake>Travail de fabrication</StuffList.Factor.WorkMake>
   <StuffList.Factor.WorkBuild>Travail de construction</StuffList.Factor.WorkBuild>
   <StuffList.Factor.Flammability>Inflammabilité</StuffList.Factor.Flammability>
-  <StuffList.Factor.MeleeCooldown>Recharge en mêlée</StuffList.Factor.MeleeCooldown>
+  <StuffList.Factor.MeleeCooldown>Récupération en mêlée</StuffList.Factor.MeleeCooldown>
   <StuffList.Base.TextileSoftness>Douceur</StuffList.Base.TextileSoftness>
-  <StuffList.Search>Rechercher : </StuffList.Search>
+  <StuffList.Search>Recherche : </StuffList.Search>
   <!-- Compatibility -->
   <StuffList.Factor.DoorOpenSpeed>Ouverture des portes</StuffList.Factor.DoorOpenSpeed>
   <StuffList.Factor.BedRestEffectiveness>Efficacité du repos</StuffList.Factor.BedRestEffectiveness>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- EN: Stuff -->
-  <StuffList.label>Matériaux</StuffList.label>
+  <StuffList.label>matériaux</StuffList.label>
   <!-- EN: A list of what stuffs are available, for comparison in crafting and construction. -->
-  <StuffList.description>Liste des matériaux disponibles, pour les comparer en vue de l'artisanat et de la construction.</StuffList.description>
+  <StuffList.description>La liste des matériaux disponibles, pour les comparer en fabrication et en construction.</StuffList.description>
 </LanguageData>
